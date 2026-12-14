@@ -1,5 +1,5 @@
-# Artes do perfil
+# Imagens do meu perfil
 
-Identidade original de Gabrielly Macario: rosa claro e verde-sálvia, coelha em pixel art com orelha dobrada, fones e cabo floral.
+Aqui ficam as imagens e animações que uso no meu perfil.
 
-GIFs animados e versões estáticas ficam nesta pasta. Consulte CREDITOS.md na raiz do repositório.
+Escolhi rosa claro e verde-sálvia, com flores e uma coelhinha de fones para acompanhar meus projetos. Os arquivos GIF têm uma versão estática em PNG.
