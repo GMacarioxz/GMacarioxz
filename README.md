@@ -1,309 +1,81 @@
+<p align="right"><strong>Português</strong> · <a href="README.en.md">English</a> · <a href="assets/macario/hero-pt.png">Sem animação</a></p>
 
-<div align="center">
+![Gabrielly Macario — entre código e conexões. Back-end, dados e IA aplicada, com uma coelha original em pixel art.](assets/macario/hero-pt.gif)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:8A2BE2,50:4B0082,100:00BFFF&text=Gabrielly%20Macario&fontSize=42&fontAlignY=35&desc=Backend%20%7C%20Data%20%7C%20Cloud%20Computing&descAlignY=55&animation=fadeIn" />
+# Oi, eu sou a Gabrielly Macario
 
-# Hi there, I'm Gabrielly Macario! 👋
+**Desenvolvedora em formação · Back-end e dados · IA aplicada**
 
-### 💻 Software Developer | Backend • Data • Cloud
-### 🎓 Systems Analysis and Development Student at FIAP
-### 📍 São Paulo, Brazil
+Estudo **Análise e Desenvolvimento de Sistemas na FIAP**, com conclusão prevista para **julho de 2028**. Minha formação também passa por Desenvolvimento de Sistemas no SENAI Francisco Matarazzo e Administração na ETEC Parque da Juventude.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=8A2BE2&center=true&vCenter=true&width=700&lines=Passionate+about+technology+and+meaningful+solutions;Backend+Development+%7C+Data+%7C+Cloud+Computing;Building+projects+with+Python%2C+Java%2C+SQL+and+Azure;Always+learning%2C+always+evolving+%F0%9F%9A%80" alt="Typing SVG" />
+Gosto de conectar as partes de uma solução: a lógica da aplicação, suas integrações e os dados que ajudam a entender o todo. Meus principais focos são **back-end e dados**, e também exploro **IA e automação** em projetos acadêmicos.
 
-<p>
-  <a href="https://github.com/GMacarioxz">
-    <img src="https://img.shields.io/badge/GitHub-GMacarioxz-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/gabriellymcr-ribeiro/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/AZ--900-Certified-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/gabriellymcr-ribeiro) · [Credly](https://www.credly.com/users/gabrielly-macario.3c9e8352) · [Repositórios](https://github.com/GMacarioxz?tab=repositories)
 
-</div>
+## Projetos principais
 
----
+### Haunted Store
 
-## 🌷 About Me
+[![Haunted Store — interfaces, componentes e uma identidade própria. Projeto pessoal com React e JavaScript.](assets/macario/haunted-pt.png)](https://haunted-store.vercel.app/)
 
-My journey into technology started when I was **16 years old**, when I decided to study **Systems Development at SENAI**.
+E-commerce fictício que desenvolvi como projeto pessoal para explorar interfaces e componentes. Inclui pesquisa, filtros, ordenação, favoritos, carrinho e checkout demonstrativo.
 
-At first, entering tech felt challenging, especially because I didn’t see many women around me in that environment. Even so, curiosity pushed me forward — and what began as an interest gradually became a real passion for building solutions, solving problems, and understanding how technology can create impact.
+**Tecnologias:** React · JavaScript · Vite · React Router · CSS.
 
-Over time, I developed a strong interest in **Backend Development**, **Data**, and **Cloud Computing**. I enjoy designing APIs, working with databases, understanding business rules, and connecting different technologies to turn ideas into real applications.
+[Explorar a demonstração](https://haunted-store.vercel.app/)
 
-One of the projects I’m most proud of is **Fatal Lady**, a full-stack e-commerce platform where I worked mainly on the backend using **Python**, **FastAPI**, **PostgreSQL**, authentication flows, integrations, and cloud deployment.
+### Fatal Lady
 
-Today, I’m studying **Systems Analysis and Development at FIAP**, expanding my knowledge in **Java, Python, C#, databases, cloud computing, and artificial intelligence**.
+![Fatal Lady — back-end, integrações e dados em um projeto acadêmico em equipe.](assets/macario/fatal-pt.png)
 
-Beyond technical growth, I also carry a personal goal: in the future, I would love to **become a teacher** and help inspire more women to pursue careers in technology 💜
+E-commerce full stack desenvolvido em equipe durante minha formação no SENAI. Minha contribuição envolveu **back-end, integração com o front-end e páginas de checkout e usuário**, além de **apoio à integração da aplicação com o banco de dados**.
 
----
+O projeto reúne autenticação, catálogo, carrinho, checkout e funcionalidades administrativas, com deploy acadêmico em Azure, Nginx e HTTPS.
 
-## ✨ A little more about me
+**Tecnologias do projeto:** Python · FastAPI · PostgreSQL · SQLAlchemy · Jinja2 · HTML · CSS · JavaScript.
 
-- 🔭 Currently focused on **Backend**, **Data**, and **Cloud**
-- 🌱 Learning more about **Java**, **software architecture**, and **AI**
-- ☁️ Microsoft **AZ-900 certified**
-- 💡 Interested in building solutions that combine **technology + impact**
-- 🎯 Future goal: become a **great developer** and later a **teacher**
-- 💜 I believe technology should create opportunities and transform lives
+*Repositório privado, sem link público disponível.*
 
----
+## Outras conexões em prática
 
-# 🛠️ Technical Toolbox
+**Dashboard Fatal Lady** — Dashboard acadêmico para explorar informações do e-commerce, com conexão ao banco e gráficos interativos. Python · Streamlit · Plotly · SQLAlchemy · PostgreSQL.
 
-### 🐍 Backend & Programming Languages
+**Meu Tempo** — Participação em protótipo acadêmico em equipe da FIAP para acessibilidade e mobilidade urbana, com interfaces, recursos de voz e fluxos demonstrativos no navegador. HTML · CSS · JavaScript · Web Speech API.
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,cs,dotnet,fastapi,flask&theme=dark"/>
-</p>
+**Turma do Bem** — Projeto acadêmico em equipe para relacionamento com doadores e parceiros, envolvendo desenvolvimento, organização de dados e automações. O projeto inclui integração de chatbot com Grok e Telegram via Node-RED. Python · Java · Node-RED · Git/GitHub.
 
-Python • Java • FastAPI
+## Tecnologias e contexto de uso
 
-### 🗄️ Databases & Data Management
+| Área | Na minha prática e formação |
+| --- | --- |
+| Back-end e integrações | Python, FastAPI, SQLAlchemy, APIs REST e Jinja2 em projetos acadêmicos |
+| Dados e visualização | SQL, PostgreSQL, Streamlit e Plotly em projetos; formação complementar em Power BI |
+| Interfaces | JavaScript, React, Vite, React Router, HTML e CSS em projetos |
+| Automação e IA | Node-RED e integração de chatbot em projeto acadêmico; cursos de fundamentos de IA e IA generativa |
+| Ferramentas e cloud | Git/GitHub em projetos; fundamentos de Azure; deploy acadêmico com Azure, Nginx e HTTPS |
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase&theme=dark"/>
-</p>
+Java integra minha formação acadêmica, e também tenho conhecimentos em AWS. **Inglês intermediário (B1).**
 
-PostgreSQL • MySQL • MariaDB • SQLite • Supabase
+## Certificações
 
-### 🎨 Frontend & Web Technologies
+- **Microsoft Certified: Azure Fundamentals — AZ-900.** Fundamentos de computação em nuvem, serviços Azure, segurança, governança e gerenciamento.
+- **Scrum Foundation Professional Certification — SFPC, CertiProf.** Fundamentos de Scrum, papéis, eventos e artefatos.
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap&theme=dark"/>
-</p>
+[Ver minhas credenciais no Credly](https://www.credly.com/users/gabrielly-macario.3c9e8352)
 
-HTML5 • CSS3 • JavaScript • TypeScript • Bootstrap • Jinja2
+<details>
+<summary>Cursos e aprendizado contínuo</summary>
 
-### ☁️ Cloud, Infrastructure & Tools
+Cursos no SENAI incluem Implantação de Serviços em Nuvem — Microsoft AZ-900, Fundamentos de IA — Microsoft AI-900, Google Cloud Foundations, Fundamentos de IA Generativa — Google Cloud, Python para Data Science, Python para Cibersegurança e Microsoft Power BI. O curso AZ-900 é separado da certificação oficial; cursos AI-900 e Google Cloud não representam certificações desses exames.
 
-<p>
-<img src="https://skillicons.dev/icons?i=azure,gcp,linux,git,github,vscode&theme=dark"/>
-</p>
-
-Microsoft Azure • Google Cloud Fundamentals • Linux • Git • GitHub
-
-### 📊 Data & Analytics
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,anaconda&theme=dark"/>
-</p>
-
-Pandas • Matplotlib • Power BI • Looker Studio • SQL
+</details>
 
 ---
 
-# ⚙️ Engineering Knowledge
+**Vamos trocar ideias sobre desenvolvimento, dados e tecnologia?**
 
-My technical education and projects have allowed me to explore different aspects of software engineering beyond writing code.
+[Me encontre no LinkedIn](https://www.linkedin.com/in/gabriellymcr-ribeiro) · [Acompanhe meus projetos](https://github.com/GMacarioxz?tab=repositories)
 
-| Area | Knowledge & Practice |
-|------|----------------------|
-| Backend Development | REST APIs, authentication, business logic, data validation and integrations |
-| Software Engineering | OOP, modularization, code organization and debugging |
-| Databases | Relational modeling, SQL, joins, normalization and database integration |
-| Authentication & Security | JWT, OAuth2, password hashing and access control |
-| Cloud Computing | Azure virtual machines, application deployment and cloud fundamentals |
-| Networking | TCP/IP fundamentals, network devices and connectivity concepts |
-| IoT & Embedded Systems | Arduino, ESP32, sensors and hardware-software integration |
-| Development Workflow | Git, GitHub, branching, commits and collaborative development |
-| Data Analytics | Data manipulation, visualization and dashboard development |
-| Agile Practices | Scrum, Kanban and collaborative project organization |
+*Conectando ideias, uma linha de cada vez.*
 
----
-
-# 🌐 Beyond Software: Networking & IoT
-
-During my technical education, I had the opportunity to explore technology from different perspectives, including computer networking and embedded systems.
-
-### 🖧 Computer Networks
-
-- Networking fundamentals and TCP/IP concepts.
-- IP addressing and connectivity.
-- Network devices and troubleshooting concepts.
-- Practical experience supporting computers and IT infrastructure.
-
-### 🔌 Internet of Things
-
-- Arduino and ESP32 projects.
-- Sensor integration.
-- Embedded programming fundamentals.
-- Interaction between hardware and software.
-- Prototyping and experimentation.
-
-These experiences helped me develop a broader perspective on how applications, devices, and infrastructure interact.
-
----
-
-# 🚀 Featured Projects
-
-## 🛍️ Fatal Lady | Full-Stack E-commerce
-
-A complete e-commerce platform developed during my technical education at SENAI.
-
-I worked mainly on the backend, implementing application logic, database integration, authentication, and external services.
-
-**Features**
-
-- User registration and authentication.
-- Google OAuth integration.
-- Product catalog and favorites.
-- Shopping cart and checkout.
-- Order and payment management.
-- PIX, boleto and credit card payment flows.
-- Password recovery.
-- Automated emails.
-- Administrative features.
-- Inventory management.
-- HTTPS cloud deployment.
-
-**Stack**
-
-`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Jinja2` `Supabase` `Azure`
-
----
-
-## 📈 Fatal Lady | Data Dashboard
-
-A dashboard developed to explore and visualize information generated by the e-commerce platform.
-
-**Stack**
-
-`Python` `Streamlit` `Plotly` `SQLAlchemy` `PostgreSQL`
-
----
-
-## 💚 Turma do Bem | FIAP Challenge
-
-An academic project developed in partnership with Turma do Bem, a nonprofit organization focused on social inclusion through oral healthcare.
-
-The project proposes a technology platform to support:
-
-- Fundraising and donor management.
-- Corporate partnership management.
-- Data centralization.
-- Process automation.
-- Decision-making through data.
-- Artificial intelligence integration.
-
-The project combines knowledge from multiple disciplines, including Java, Python, Frontend Development, Relational Databases, and Artificial Intelligence.
-
----
-
-# 💼 Professional Experience
-
-My experience combines software development, technical support, and operational systems.
-
-### Software Development
-
-Experience with backend and full-stack development activities, including application logic, database integration, and software maintenance.
-
-### IT Support
-
-Experience supporting users, computers, notebooks, Chromebooks, laboratory equipment, and technical infrastructure.
-
-### Control Desk
-
-Experience with operational systems, data organization, user access management, and monitoring activities.
-
-These roles helped me develop problem-solving skills, technical communication, adaptability, and a practical understanding of how technology supports business operations.
-
----
-
-# 🎓 Education
-
-### FIAP
-**Systems Analysis and Development**
-
-Currently pursuing my undergraduate degree, with a focus on software development and technology.
-
-### SENAI Francisco Matarazzo
-**Technical Degree in Systems Development**
-
-Completed in 2026.
-
-Technical education covering programming, databases, software development, networking concepts, and practical projects.
-
-### Centro Paula Souza
-**Technical Degree in Administration**
-
-Completed in 2025.
-
-An additional foundation in business processes, organization, and management.
-
----
-
-# 🏅 Certifications & Continuous Learning
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Microsoft-AZ--900_Certified-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Google_Cloud-Foundations-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-
-</div>
-
-### 📚 Additional Education
-
-- Python for Cybersecurity.
-- Data Science fundamentals.
-- Microsoft Power BI.
-- Google Looker Studio.
-- Scrum fundamentals.
-
-### 🌱 Currently Exploring
-
-- Java and Object-Oriented Programming.
-- Cloud architecture and services.
-- Software architecture and design.
-- Artificial Intelligence.
-- Data engineering concepts.
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=GMacarioxz&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GMacarioxz&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=GMacarioxz&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 🤝 Let's Connect
-
-I'm interested in opportunities involving software development, backend engineering, data, and cloud computing.
-
-I enjoy exchanging knowledge, connecting with professionals, and exploring how technology can solve meaningful problems.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/gabriellymcr-ribeiro/">
-<img src="https://img.shields.io/badge/LinkedIn-Gabrielly_Macario-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/GMacarioxz">
-<img src="https://img.shields.io/badge/GitHub-GMacarioxz-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💜 Building technology. Creating opportunities. Making an impact.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:654EA3,100:4776E6&height=120&section=footer"/>
-
-</div>
+<sub>Um pouco de rosa, sálvia e curiosidade por aqui. [Sobre o visual](CREDITOS.md).</sub>
