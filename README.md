@@ -72,18 +72,6 @@ Nesse projeto, trabalhei nas **interfaces do aplicativo e da área administrativ
 
 <br>
 
-<details>
-<summary><strong>Outros projetos da minha formação</strong></summary>
-
-**Turma do Bem** é um projeto acadêmico que desenvolvi em equipe para apoiar o relacionamento com doadores e parceiros, reunindo organização de informações e automação de processos.
-
-Nesse projeto, trabalhei no **desenvolvimento em Java e na modelagem do banco de dados relacional com Oracle SQL Developer Data Modeler**. Minha participação envolveu organizar as entidades, os atributos e os relacionamentos para representar as informações utilizadas pela aplicação. Também contribuí com a lógica em Java, relacionando as necessidades do projeto à estrutura dos dados.
-
-**Tecnologias da minha participação:** Java e Oracle SQL Developer Data Modeler, com foco em banco de dados relacional. O projeto também reúne automações e integração de chatbot com Grok e Telegram via Node-RED.
-
-
-</details>
-
 <br><br>
 
 ![Tecnologias](assets/macario/stack-pt.png)
@@ -148,7 +136,8 @@ Git/GitHub em projetos; Java na formação acadêmica; fundamentos de Azure e al
 - **Microsoft Certified: Azure Fundamentals — AZ-900:** fundamentos de computação em nuvem, serviços Azure, segurança, governança e gerenciamento.
 - **Scrum Foundation Professional Certification — SFPC, CertiProf:** fundamentos do framework Scrum, papéis, eventos e artefatos.
 
-[Conferir minhas credenciais ↗](https://www.credly.com/users/gabrielly-macario.3c9e8352)
+[Conferir minhas credenciais ↗](
+  https://www.credly.com/users/gmacarioxz)
 
 <br><br>
 
