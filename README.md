@@ -156,7 +156,27 @@ Meus cursos complementam o que estudo na formação técnica e na faculdade. Ele
 
 <br clear="left">
 
-![Meus sete cursos no SENAI](assets/macario/cursos-lista-pt.png)
+- **Implantação de Serviços em Nuvem — Microsoft AZ-900 · SENAI**  
+  Fundamentos de computação em nuvem e serviços Azure, com conceitos de segurança, governança e gerenciamento. Fiz o curso e também obtive a certificação oficial **Azure Fundamentals**, apresentada acima.
+
+- **Fundamentos de Inteligência Artificial — Microsoft AI-900 · SENAI**  
+  Conceitos de inteligência artificial e aprendizado de máquina, além de aplicações de IA. Esse estudo faz parte da minha base para entender as ferramentas que uso e continuar aprendendo sobre o tema.
+
+- **Google Cloud Foundations · SENAI**  
+  Introdução à computação em nuvem e aos fundamentos do Google Cloud. Complementa meus estudos de cloud; está listado aqui como curso.
+
+- **Fundamentos de Inteligência Artificial Generativa — Google Cloud · SENAI**  
+  Introdução à IA generativa, seus conceitos e possibilidades de aplicação. É uma formação de fundamentos, separada das integrações de chatbot feitas em projeto acadêmico.
+
+- **Programação em Python para Data Science · SENAI**  
+  Python voltado ao trabalho com dados, análise e visualização. Também tenho conhecimentos em Pandas e Matplotlib; nos projetos, uso Streamlit e Plotly para apresentar informações em dashboards.
+
+- **Programação em Python para Cibersegurança · SENAI**  
+  Estudo de Python no contexto de segurança da informação, como parte da minha formação complementar em programação.
+
+- **Microsoft Power BI · SENAI**  
+  Formação em visualização de dados e criação de dashboards no Power BI. Esse curso complementa os projetos de dashboard que desenvolvo com Python; são ferramentas e experiências diferentes.
+
 
 
 
