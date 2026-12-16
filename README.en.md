@@ -24,7 +24,7 @@
 
 <br>
 
-<img align="left" src="assets/macario/computador.png" width="190" alt="Pixel-art computer with flowers and a terminal" />
+<img align="left" src="assets/macario/computador.png" width="25%" alt="Pixel-art computer with flowers and a terminal" />
 
 My background brings together **Business Administration and Systems Development**. I studied Business Administration at ETEC Parque da Juventude and Systems Development at SENAI Francisco Matarazzo. I’m now studying **Systems Analysis and Development at FIAP**, with expected graduation in **July 2028**.
 
@@ -150,7 +150,7 @@ Git/GitHub in projects; Java as part of my academic education; Azure fundamental
 
 <br>
 
-<img align="left" src="assets/macario/livros.png" width="170" alt="Pixel-art books and a flower" />
+<img align="left" src="assets/macario/livros.png" width="25%" alt="Pixel-art books and a flower" />
 
 These courses complement my technical education and university studies. They cover **programming, data, cloud and artificial intelligence**, from cloud and AI fundamentals to Python and data visualization tools. These are the subjects I’ve studied along the way.
 

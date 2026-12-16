@@ -24,7 +24,7 @@
 
 <br>
 
-<img align="left" src="assets/macario/computador.png" width="190" alt="Computador em pixel art com flores e terminal" />
+<img align="left" src="assets/macario/computador.png" width="25%" alt="Computador em pixel art com flores e terminal" />
 
 Minha trajetória reúne **Administração e Desenvolvimento de Sistemas**. Fiz o técnico em Administração na ETEC Parque da Juventude e o de Desenvolvimento de Sistemas no SENAI Francisco Matarazzo. Hoje curso **Análise e Desenvolvimento de Sistemas na FIAP**, com conclusão prevista para **julho de 2028**.
 
@@ -150,7 +150,7 @@ Git/GitHub em projetos; Java na formação acadêmica; fundamentos de Azure e co
 
 <br>
 
-<img align="left" src="assets/macario/livros.png" width="170" alt="Livros e uma flor em pixel art" />
+<img align="left" src="assets/macario/livros.png" width="25%" alt="Livros e uma flor em pixel art" />
 
 Meus cursos complementam o que estudo na formação técnica e na faculdade. Eles passam por **programação, dados, cloud e inteligência artificial**: de fundamentos de nuvem e IA ao uso de Python e ferramentas de visualização. Aqui estão os temas que fizeram parte desses estudos.
 
