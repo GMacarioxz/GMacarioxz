@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/gabriellymcr-ribeiro"><img src="assets/macario/link-linkedin.png" width="156" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="https://www.credly.com/users/gabrielly-macario.3c9e8352"><img src="assets/macario/link-credly.png" width="156" alt="Credly" /></a>
+  <a href="https://www.credly.com/users/gmacarioxz"><img src="assets/macario/link-credly.png" width="156" alt="Credly" /></a>
   &nbsp;
   <a href="https://github.com/GMacarioxz?tab=repositories"><img src="assets/macario/link-repos.png" width="156" alt="GitHub" /></a>
 </p>
@@ -23,7 +23,7 @@
 
 <br>
 
-<h3 align="justify">Oie, sou a Gabrielly, mas pode me chamar de Gaby! Tenho 19 anos e gosto de transformar aquele “será que dá pra fazer?” em projeto.</h3>
+<h3 align="justify">Oie, sou a Gabrielly, mas pode me chamar de Gaby! Tenho 19 anos e adoooro o mundo da tecnologia. ❤️</h3>
 
 Gosto de aprender colocando as ideias em prática. Meu interesse está principalmente em back-end e dados, mas também estudo IA e automação. Aqui você encontra um pouco dos projetos que fazem parte desse caminho e alguns que ainda estou construindo! KK. Tudo no seu tempo!
 
@@ -49,8 +49,10 @@ Meus dois focos principais são **back-end e dados**. IA e automação também e
 
 <br>
 
-**Haunted Store** é um e-commerce fictício que desenvolvi como projeto pessoal. A loja reúne pesquisa, filtros, ordenação, favoritos, carrinho e um checkout demonstrativo.
-Usei **React, JavaScript, Vite, React Router e CSS** para trabalhar a organização da interface e dos componentes. O projeto está disponível para navegar e conhecer as funcionalidades.
+**Haunted Store** é um e-commerce fictício que desenvolvi como projeto pessoal, com uma temática de terror. A ideia foi criar uma loja em que fosse possível explorar os produtos e experimentar o fluxo de compra, da pesquisa ao checkout demonstrativo. Nesse projeto, trabalhei no **desenvolvimento da interface com React e JavaScript**, organizando as páginas e os componentes da aplicação. Implementei recursos de pesquisa, filtros e ordenação de produtos, além de favoritos, carrinho e navegação entre as páginas com **React Router**.
+Também trabalhei na **estilização com CSS e na responsividade**, mantendo a identidade visual da loja em diferentes tamanhos de tela. Foi um projeto em que pude praticar a criação de componentes e a lógica das interações, cuidando tanto da aparência quanto do funcionamento da interface.
+
+**Tecnologias:** React, JavaScript, Vite, React Router e CSS. O checkout é demonstrativo, sem processamento de pagamentos reais.
 
 [Conhecer a Haunted Store ↗](https://haunted-store.vercel.app/)
 
@@ -62,9 +64,7 @@ Usei **React, JavaScript, Vite, React Router e CSS** para trabalhar a organizaç
 
 **Meu Tempo** é um projeto que desenvolvi em equipe na **Global Solution da FIAP**, pensando na autonomia de pessoas com deficiência, pessoas idosas e pessoas com mobilidade reduzida nos deslocamentos pela cidade.
 
-Nesse projeto, trabalhei nas **interfaces do aplicativo e da área administrativa**, incluindo telas de cadastro e login, validação de formulários e painéis de atendimento. Também contribuí para conectar as solicitações feitas pelo cidadão ao acompanhamento nos painéis, nos fluxos demonstrativos de travessia, apoio em estações e zeladoria urbana.
-
-Outra parte da minha participação foi nos **recursos de acessibilidade**: ajustes de tema escuro, alto contraste, tamanho dos textos, preferências salvas e orientações por voz. Também fiz ajustes de responsividade para melhorar o uso em telas menores. Foi um projeto em que trabalhei tanto no visual quanto na lógica das interações com **JavaScript**.
+Nesse projeto, trabalhei nas **interfaces do aplicativo e da área administrativa**, incluindo telas de cadastro e login, validação de formulários e painéis de atendimento. Também contribuí para conectar as solicitações feitas pelo cidadão ao acompanhamento nos painéis, nos fluxos demonstrativos de travessia, apoio em estações e zeladoria urbana. Outra parte da minha participação foi nos **recursos de acessibilidade**: ajustes de tema escuro, alto contraste, tamanho dos textos, preferências salvas e orientações por voz. Também fiz ajustes de responsividade para melhorar o uso em telas menores. Foi um projeto em que trabalhei tanto no visual quanto na lógica das interações com **JavaScript**.
 
 **Tecnologias:** HTML, CSS, JavaScript e Web Speech API, com **localStorage e sessionStorage** para guardar os dados da demonstração no navegador. Essa entrega é um protótipo front-end, com fluxos simulados e sem back-end ou banco de dados externo.
 
@@ -72,20 +72,13 @@ Outra parte da minha participação foi nos **recursos de acessibilidade**: ajus
 
 <br>
 
-<details>
-<summary><strong>Outros projetos da minha formação</strong></summary>
-
-- **Turma do Bem:** projeto acadêmico em equipe para relacionamento com doadores e parceiros, envolvendo organização de dados e automações. Inclui integração de chatbot com Grok e Telegram via Node-RED; Python, Java e Git/GitHub também fazem parte do projeto.
-
-</details>
-
 <br><br>
 
 ![Tecnologias](assets/macario/stack-pt.png)
 
 <br>
 
-As stacks abaixo aparecem nos meus projetos e estudos. **Back-end e dados têm o mesmo espaço nos meus interesses**; interfaces, automação e cloud completam essa formação.
+As stacks abaixo aparecem nos meus projetos e estudos. **Back-end e dados têm o mesmo espaço nos meus interesses!**; interfaces, automação e cloud completam essa formação.
 
 <br>
 
@@ -136,14 +129,20 @@ Git/GitHub em projetos; Java na formação acadêmica; fundamentos de Azure e al
 
 <br>
 
-[![AZ-900 / Microsoft Certified Azure Fundamentals · SFPC / Scrum Foundation Professional Certification CertiProf](assets/macario/credenciais-pt.png)](https://www.credly.com/users/gabrielly-macario.3c9e8352)
+![AZ-900 / Microsoft Certified Azure Fundamentals · SFPC / Scrum Foundation Professional Certification CertiProf](assets/macario/credenciais-pt.png)
 
 <br>
 
 - **Microsoft Certified: Azure Fundamentals — AZ-900:** fundamentos de computação em nuvem, serviços Azure, segurança, governança e gerenciamento.
 - **Scrum Foundation Professional Certification — SFPC, CertiProf:** fundamentos do framework Scrum, papéis, eventos e artefatos.
 
-[Conferir minhas credenciais ↗](https://www.credly.com/users/gabrielly-macario.3c9e8352)
+<p align="center">
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/GabriellyMacarioxz/AE52759773F71D01?sharingId=879D02BC00E98C37"><img src="assets/macario/botao-az900.png" width="190" alt="AZ-900 — Microsoft Learn" /></a>
+  &nbsp;
+  <a href="assets/macario/scrum-foundation.jpg"><img src="assets/macario/botao-scrum.png" width="190" alt="Scrum Foundation — CertiProf" /></a>
+  &nbsp;
+  <a href="https://www.credly.com/users/gmacarioxz"><img src="assets/macario/botao-demais-pt.png" width="190" alt="Demais credenciais — Credly" /></a>
+</p>
 
 <br><br>
 
@@ -189,3 +188,4 @@ Meus cursos complementam o que estudo na formação técnica e na faculdade. Ele
 ![Obrigada pela visita! Foi bom ter você por aqui. Até a próxima!](assets/macario/obrigada-pt.gif)
 
 <sub>[Sobre as imagens](CREDITOS.md)</sub>
+
