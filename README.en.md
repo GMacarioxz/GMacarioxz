@@ -4,7 +4,7 @@
   <a href="README.en.md"><img src="assets/macario/idioma-en.png" width="118" alt="English" /></a>
 </p>
 
-![Look who stopped by! Gabrielly Macario — back-end, data and applied AI](assets/macario/hero-en.gif)
+![Look who stopped by! Gabrielly Ribeiro — back-end, data and applied AI](assets/macario/hero-en.gif)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gabriellymcr-ribeiro"><img src="assets/macario/link-linkedin.png" width="156" alt="LinkedIn" /></a>
@@ -91,11 +91,11 @@ These technologies are part of my projects and studies. **Back-end development a
 **Back-end and data · projects**
 
 <p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg" width="44" height="44" alt="Python" title="Python" /> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/fastapi/fastapi-original.svg" width="44" height="44" alt="FastAPI" title="FastAPI" /> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/postgresql/postgresql-original.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL" /> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/streamlit/streamlit-original.svg" width="44" height="44" alt="Streamlit" title="Streamlit" /> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/plotly/plotly-original.svg" width="44" height="44" alt="Plotly" title="Plotly" /> &nbsp;
+<img src="https://img.shields.io/badge/Python-292332?style=for-the-badge&amp;logo=python&amp;logoColor=E5B5CE" height="28" alt="Python" title="Python" /> &nbsp;
+<img src="https://img.shields.io/badge/FastAPI-292332?style=for-the-badge&amp;logo=fastapi&amp;logoColor=9EBAAE" height="28" alt="FastAPI" title="FastAPI" /> &nbsp;
+<img src="https://img.shields.io/badge/PostgreSQL-292332?style=for-the-badge&amp;logo=postgresql&amp;logoColor=E5B5CE" height="28" alt="PostgreSQL" title="PostgreSQL" /> &nbsp;
+<img src="https://img.shields.io/badge/Streamlit-292332?style=for-the-badge&amp;logo=streamlit&amp;logoColor=9EBAAE" height="28" alt="Streamlit" title="Streamlit" /> &nbsp;
+<img src="https://img.shields.io/badge/Plotly-292332?style=for-the-badge&amp;logo=plotly&amp;logoColor=E5B5CE" height="28" alt="Plotly" title="Plotly" /> &nbsp;
 </p>
 
 Python · FastAPI · SQL · PostgreSQL · SQLAlchemy · REST APIs · Streamlit · Plotly.
@@ -105,11 +105,11 @@ Python · FastAPI · SQL · PostgreSQL · SQLAlchemy · REST APIs · Streamlit �
 **Interfaces · projects**
 
 <p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript" title="JavaScript" /> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg" width="44" height="44" alt="React" title="React" /> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/vitejs/vitejs-original.svg" width="44" height="44" alt="Vite" title="Vite" /> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/html5/html5-original.svg" width="44" height="44" alt="HTML" title="HTML" /> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/css3/css3-original.svg" width="44" height="44" alt="CSS" title="CSS" /> &nbsp;
+<img src="https://img.shields.io/badge/JavaScript-292332?style=for-the-badge&amp;logo=javascript&amp;logoColor=9EBAAE" height="28" alt="JavaScript" title="JavaScript" /> &nbsp;
+<img src="https://img.shields.io/badge/React-292332?style=for-the-badge&amp;logo=react&amp;logoColor=E5B5CE" height="28" alt="React" title="React" /> &nbsp;
+<img src="https://img.shields.io/badge/Vite-292332?style=for-the-badge&amp;logo=vite&amp;logoColor=9EBAAE" height="28" alt="Vite" title="Vite" /> &nbsp;
+<img src="https://img.shields.io/badge/HTML-292332?style=for-the-badge&amp;logo=html5&amp;logoColor=E5B5CE" height="28" alt="HTML" title="HTML" /> &nbsp;
+<img src="https://img.shields.io/badge/CSS-292332?style=for-the-badge&amp;logo=css&amp;logoColor=9EBAAE" height="28" alt="CSS" title="CSS" /> &nbsp;
 </p>
 
 JavaScript · React · Vite · React Router · HTML · CSS · Jinja2 · Web Speech API.
@@ -119,9 +119,9 @@ JavaScript · React · Vite · React Router · HTML · CSS · Jinja2 · Web Spee
 **Tools, education and cloud**
 
 <p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/git/git-original.svg" width="44" height="44" alt="Git" title="Git" /> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/java/java-original.svg" width="44" height="44" alt="Java" title="Java" /> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/azure/azure-original.svg" width="44" height="44" alt="Azure" title="Azure" /> &nbsp;
+<img src="https://img.shields.io/badge/Git-292332?style=for-the-badge&amp;logo=git&amp;logoColor=E5B5CE" height="28" alt="Git" title="Git" /> &nbsp;
+<img src="https://img.shields.io/badge/Java-292332?style=for-the-badge&amp;logo=openjdk&amp;logoColor=9EBAAE" height="28" alt="Java" title="Java" /> &nbsp;
+<img src="https://img.shields.io/badge/Azure-292332?style=for-the-badge&amp;logoColor=E5B5CE" height="28" alt="Azure" title="Azure" /> &nbsp;
 </p>
 
 Git/GitHub in projects; Java as part of my academic education; Azure fundamentals and some knowledge of AWS. Academic deployment with Azure, Nginx and HTTPS. Node-RED and a chatbot integration in an academic project.
@@ -194,5 +194,6 @@ These courses complement my technical education and university studies. They cov
 ![Thanks for stopping by! It was lovely having you here. See you around!](assets/macario/obrigada-en.gif)
 
 <sub>[About the images](CREDITOS.md)</sub>
+
 
 
