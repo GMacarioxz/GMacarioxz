@@ -23,9 +23,9 @@
 
 <br>
 
-<h3 align="justify">Hi, I’m Gabrielly! I’m 19 years old and I enjoy technology.</h3>
+<h3 align="justify">Hi! I’m Gabrielly, but you can call me Gaby. I’m 19, and I enjoy turning “could we build that?” into a project.</h3>
 
-I enjoy learning by putting ideas into practice. I’m mainly interested in back-end development and data, and I also study AI and automation. Here you’ll find some of the projects from that journey.
+I enjoy learning by putting ideas into practice. I’m mainly interested in back-end development and data, and I also study AI and automation. Here you’ll find projects from that journey, including a few I’m still working on. One step at a time!
 
 <img align="left" src="assets/macario/computador.png" width="25%" alt="Pixel-art computer with flowers and a terminal" />
 
@@ -35,7 +35,7 @@ My background brings together **Business Administration and Systems Development*
 
 At SENAI, I took part in a team e-commerce project, working on **back-end development, front-end integration, checkout and user pages**. I also helped integrate the application with the database. This was one of the settings where I used **Python, FastAPI, PostgreSQL and SQLAlchemy**. I also participated in a dashboard project with **Streamlit and Plotly**.
 
-Some of my projects take a different direction: I built **Haunted Store**, a fictional shop with **React and JavaScript**, and I’m part of the team behind **Meu Tempo**, an accessibility and urban mobility prototype. These different experiences are part of my development education.
+Some of my projects take a different direction: I built **Haunted Store**, a fictional shop with **React and JavaScript**, and I worked on interfaces, app flows, administrative dashboards and accessibility features in the team project **Meu Tempo**. These different experiences are part of my development education.
 
 My two main interests are **back-end development and data**. AI and automation are also part of my studies and academic projects, including a chatbot integration with **Node-RED**. This is where I share what I’ve built and what I’m learning — there’s still plenty to explore.
 
@@ -63,11 +63,13 @@ I used **React, JavaScript, Vite, React Router and CSS** to work on the interfac
 
 <br>
 
-**Meu Tempo** is an academic team project for **FIAP’s Global Solution**, focused on helping people with disabilities, older adults and people with reduced mobility move around the city more independently.
+**Meu Tempo** is a project I developed as part of a team for **FIAP’s Global Solution**, focused on helping people with disabilities, older adults and people with reduced mobility move around the city more independently.
 
-I’m part of the project team. The web deliverable is a **front-end prototype built with HTML, CSS and JavaScript**, with demo flows for assisted crossings, requesting support at train stations and reporting urban barriers, as well as administrative dashboards and accessibility and text-to-speech features.
+I worked on the **citizen app and administrative interfaces**, including registration and login screens, form validation and service dashboards. I also contributed to connecting citizen requests with the dashboards used to track them, across demo flows for assisted crossings, support at train stations and reporting urban barriers.
 
-These are simulated flows: data is stored in **localStorage and sessionStorage**, and speech features use the **Web Speech API**. This version runs in the browser, without an external back-end or database.
+I also contributed to **accessibility features**, including dark mode, high contrast, text size adjustments, saved preferences and spoken guidance, as well as responsive layouts for smaller screens. This project gave me experience with both the visual interface and the interaction logic in **JavaScript**.
+
+**Technologies:** HTML, CSS, JavaScript and the Web Speech API, with **localStorage and sessionStorage** for storing demo data in the browser. This deliverable is a front-end prototype with simulated flows and no external back-end or database.
 
 [Visit the Meu Tempo repository ↗](https://github.com/TDB-challenge/meu-tempo)
 
@@ -191,3 +193,4 @@ These courses complement my technical education and university studies. They cov
 ![Thanks for stopping by! It was lovely having you here. See you around!](assets/macario/obrigada-en.gif)
 
 <sub>[About the images](CREDITOS.md)</sub>
+

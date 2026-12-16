@@ -23,9 +23,9 @@
 
 <br>
 
-<h3 align="justify">Oi, sou a Gabrielly! Tenho 19 anos e gosto de tecnologia.</h3>
+<h3 align="justify">Oie, sou a Gabrielly, mas pode me chamar de Gaby! Tenho 19 anos e gosto de transformar aquele “será que dá pra fazer?” em projeto.</h3>
 
-Gosto de aprender colocando as ideias em prática. Meu interesse está principalmente em back-end e dados, mas também estudo IA e automação. Aqui você encontra um pouco dos projetos que fazem parte desse caminho.
+Gosto de aprender colocando as ideias em prática. Meu interesse está principalmente em back-end e dados, mas também estudo IA e automação. Aqui você encontra um pouco dos projetos que fazem parte desse caminho e alguns que ainda estou construindo! KK. Tudo no seu tempo!
 
 <img align="left" src="assets/macario/computador.png" width="25%" alt="Computador em pixel art com flores e terminal" />
 
@@ -33,11 +33,9 @@ Minha trajetória reúne **Administração e Desenvolvimento de Sistemas**. Fiz 
 
 <br clear="left">
 
-No SENAI, participei de um e-commerce em equipe e trabalhei no **back-end, na integração com o front-end e em páginas de checkout e usuário**. Também ajudei a integrar a aplicação ao banco de dados. Foi um dos contextos em que usei **Python, FastAPI, PostgreSQL e SQLAlchemy**, além de participar de um projeto de dashboard com **Streamlit e Plotly**.
+No SENAI, participei de um e-commerce em equipe chamado **Fatal Lady**, e trabalhei no **back-end, na integração com o front-end e em páginas de checkout e usuário**. Também ajudei a integrar a aplicação ao banco de dados. Foi um dos contextos em que usei **Python, FastAPI, PostgreSQL e SQLAlchemy**, além de participar de um projeto de dashboard com **Streamlit e Plotly**. Também tenho projetos com outra cara: na **Haunted Store**, desenvolvi uma loja fictícia com **React e JavaScript**; no **Meu Tempo**, trabalhei nas interfaces, nos fluxos do aplicativo, nos painéis administrativos e em recursos de acessibilidade. São experiências diferentes que fazem parte da minha formação em desenvolvimento.
 
-Também tenho projetos com outra cara: na **Haunted Store**, desenvolvi uma loja fictícia com **React e JavaScript**; no **Meu Tempo**, participo de um protótipo em equipe sobre acessibilidade e mobilidade urbana. São experiências diferentes que fazem parte da minha formação em desenvolvimento.
-
-Meus dois focos principais são **back-end e dados**. IA e automação também entram nos meus estudos e projetos acadêmicos, incluindo integração de chatbot com **Node-RED**. Por aqui, reúno o que já fiz e o que estou aprendendo — ainda tenho bastante coisa para explorar.
+Meus dois focos principais são **back-end e dados**. IA e automação também entram nos meus estudos e projetos acadêmicos, incluindo integração de chatbot com **Node-RED**, um dos aprendizados que eu tive com a FIAP atualmente. Por aqui, reúno o que já fiz e o que estou aprendendo — ainda tenho bastante coisa para explorar!!
 
 **Inglês intermediário (B1).**
 
@@ -52,7 +50,6 @@ Meus dois focos principais são **back-end e dados**. IA e automação também e
 <br>
 
 **Haunted Store** é um e-commerce fictício que desenvolvi como projeto pessoal. A loja reúne pesquisa, filtros, ordenação, favoritos, carrinho e um checkout demonstrativo.
-
 Usei **React, JavaScript, Vite, React Router e CSS** para trabalhar a organização da interface e dos componentes. O projeto está disponível para navegar e conhecer as funcionalidades.
 
 [Conhecer a Haunted Store ↗](https://haunted-store.vercel.app/)
@@ -63,11 +60,13 @@ Usei **React, JavaScript, Vite, React Router e CSS** para trabalhar a organizaç
 
 <br>
 
-**Meu Tempo** é um projeto acadêmico em equipe da **Global Solution da FIAP**, com foco na autonomia de pessoas com deficiência, pessoas idosas e pessoas com mobilidade reduzida nos deslocamentos pela cidade.
+**Meu Tempo** é um projeto que desenvolvi em equipe na **Global Solution da FIAP**, pensando na autonomia de pessoas com deficiência, pessoas idosas e pessoas com mobilidade reduzida nos deslocamentos pela cidade.
 
-Participo do projeto, cuja entrega web é um **protótipo front-end em HTML, CSS e JavaScript**. Ele apresenta fluxos de travessia assistida, solicitação de apoio em estações e registro de barreiras urbanas, além de painéis administrativos e recursos de acessibilidade e leitura por voz.
+Nesse projeto, trabalhei nas **interfaces do aplicativo e da área administrativa**, incluindo telas de cadastro e login, validação de formulários e painéis de atendimento. Também contribuí para conectar as solicitações feitas pelo cidadão ao acompanhamento nos painéis, nos fluxos demonstrativos de travessia, apoio em estações e zeladoria urbana.
 
-Os fluxos são demonstrativos: os dados ficam em **localStorage e sessionStorage**, e os recursos de voz usam **Web Speech API**. Essa versão funciona no navegador, sem back-end ou banco de dados externo.
+Outra parte da minha participação foi nos **recursos de acessibilidade**: ajustes de tema escuro, alto contraste, tamanho dos textos, preferências salvas e orientações por voz. Também fiz ajustes de responsividade para melhorar o uso em telas menores. Foi um projeto em que trabalhei tanto no visual quanto na lógica das interações com **JavaScript**.
+
+**Tecnologias:** HTML, CSS, JavaScript e Web Speech API, com **localStorage e sessionStorage** para guardar os dados da demonstração no navegador. Essa entrega é um protótipo front-end, com fluxos simulados e sem back-end ou banco de dados externo.
 
 [Ver o repositório do Meu Tempo ↗](https://github.com/TDB-challenge/meu-tempo)
 
@@ -76,7 +75,6 @@ Os fluxos são demonstrativos: os dados ficam em **localStorage e sessionStorage
 <details>
 <summary><strong>Outros projetos da minha formação</strong></summary>
 
-- **Dashboard Fatal Lady:** projeto acadêmico para explorar informações de um e-commerce, com conexão ao banco e gráficos interativos. Python, Streamlit, Plotly, SQLAlchemy e PostgreSQL.
 - **Turma do Bem:** projeto acadêmico em equipe para relacionamento com doadores e parceiros, envolvendo organização de dados e automações. Inclui integração de chatbot com Grok e Telegram via Node-RED; Python, Java e Git/GitHub também fazem parte do projeto.
 
 </details>
@@ -127,7 +125,7 @@ JavaScript · React · Vite · React Router · HTML · CSS · Jinja2 · Web Spee
 <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/azure/azure-original.svg" width="44" height="44" alt="Azure" title="Azure" /> &nbsp;
 </p>
 
-Git/GitHub em projetos; Java na formação acadêmica; fundamentos de Azure e conhecimentos em AWS. Deploy acadêmico com Azure, Nginx e HTTPS. Node-RED e integração de chatbot em projeto acadêmico.
+Git/GitHub em projetos; Java na formação acadêmica; fundamentos de Azure e alguns conhecimentos em AWS. Deploy acadêmico com Azure, Nginx e HTTPS. Node-RED e integração de chatbot em projeto acadêmico.
 
 <br>
 
