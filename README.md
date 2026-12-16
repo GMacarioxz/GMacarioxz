@@ -129,15 +129,20 @@ Git/GitHub em projetos; Java na formação acadêmica; fundamentos de Azure e al
 
 <br>
 
-[![AZ-900 / Microsoft Certified Azure Fundamentals · SFPC / Scrum Foundation Professional Certification CertiProf](assets/macario/credenciais-pt.png)](https://www.credly.com/users/gabrielly-macario.3c9e8352)
+![AZ-900 / Microsoft Certified Azure Fundamentals · SFPC / Scrum Foundation Professional Certification CertiProf](assets/macario/credenciais-pt.png)
 
 <br>
 
 - **Microsoft Certified: Azure Fundamentals — AZ-900:** fundamentos de computação em nuvem, serviços Azure, segurança, governança e gerenciamento.
 - **Scrum Foundation Professional Certification — SFPC, CertiProf:** fundamentos do framework Scrum, papéis, eventos e artefatos.
 
-[Conferir minhas credenciais ↗](
-  https://www.credly.com/users/gmacarioxz)
+<p align="center">
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/GabriellyMacarioxz/AE52759773F71D01?sharingId=879D02BC00E98C37"><img src="assets/macario/botao-az900.png" width="190" alt="AZ-900 — Microsoft Learn" /></a>
+  &nbsp;
+  <a href="assets/macario/scrum-foundation.jpg"><img src="assets/macario/botao-scrum.png" width="190" alt="Scrum Foundation — CertiProf" /></a>
+  &nbsp;
+  <a href="https://www.credly.com/users/gmacarioxz"><img src="assets/macario/botao-demais-pt.png" width="190" alt="Demais credenciais — Credly" /></a>
+</p>
 
 <br><br>
 
@@ -183,3 +188,4 @@ Meus cursos complementam o que estudo na formação técnica e na faculdade. Ele
 ![Obrigada pela visita! Foi bom ter você por aqui. Até a próxima!](assets/macario/obrigada-pt.gif)
 
 <sub>[Sobre as imagens](CREDITOS.md)</sub>
+

@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/gabriellymcr-ribeiro"><img src="assets/macario/link-linkedin.png" width="156" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="https://www.credly.com/users/gabrielly-macario.3c9e8352"><img src="assets/macario/link-credly.png" width="156" alt="Credly" /></a>
+  <a href="https://www.credly.com/users/gmacarioxz"><img src="assets/macario/link-credly.png" width="156" alt="Credly" /></a>
   &nbsp;
   <a href="https://github.com/GMacarioxz?tab=repositories"><img src="assets/macario/link-repos.png" width="156" alt="GitHub" /></a>
 </p>
@@ -23,9 +23,9 @@
 
 <br>
 
-<h3 align="justify">Hi! I’m Gabrielly, but you can call me Gaby. I’m 19, and I enjoy turning “could we build that?” into a project.</h3>
+<h3 align="justify">Hii, I’m Gabrielly, but you can call me Gaby! I’m 19 and I looove the world of technology. ❤️</h3>
 
-I enjoy learning by putting ideas into practice. I’m mainly interested in back-end development and data, and I also study AI and automation. Here you’ll find projects from that journey, including a few I’m still working on. One step at a time!
+I enjoy learning by putting ideas into practice. I’m mainly interested in back-end development and data, and I also study AI and automation. Here you’ll find projects from that journey, including a few I’m still building! Haha. One step at a time!
 
 <img align="left" src="assets/macario/computador.png" width="25%" alt="Pixel-art computer with flowers and a terminal" />
 
@@ -33,11 +33,11 @@ My background brings together **Business Administration and Systems Development*
 
 <br clear="left">
 
-At SENAI, I took part in a team e-commerce project, working on **back-end development, front-end integration, checkout and user pages**. I also helped integrate the application with the database. This was one of the settings where I used **Python, FastAPI, PostgreSQL and SQLAlchemy**. I also participated in a dashboard project with **Streamlit and Plotly**.
+At SENAI, I took part in a team e-commerce project called **Fatal Lady**, working on **back-end development, front-end integration, checkout and user pages**. I also helped integrate the application with the database. This was one of the settings where I used **Python, FastAPI, PostgreSQL and SQLAlchemy**. I also participated in a dashboard project with **Streamlit and Plotly**.
 
 Some of my projects take a different direction: I built **Haunted Store**, a fictional shop with **React and JavaScript**, and I worked on interfaces, app flows, administrative dashboards and accessibility features in the team project **Meu Tempo**. These different experiences are part of my development education.
 
-My two main interests are **back-end development and data**. AI and automation are also part of my studies and academic projects, including a chatbot integration with **Node-RED**. This is where I share what I’ve built and what I’m learning — there’s still plenty to explore.
+My two main interests are **back-end development and data**. AI and automation are also part of my studies and academic projects, including a chatbot integration with **Node-RED**, one of the things I’ve been learning at FIAP. This is where I share what I’ve built and what I’m learning — there’s still so much to explore!!
 
 **Intermediate English (B1).**
 
@@ -51,9 +51,11 @@ My two main interests are **back-end development and data**. AI and automation a
 
 <br>
 
-**Haunted Store** is a fictional e-commerce store I developed as a personal project. It includes search, filters, sorting, favorites, a shopping cart and a demo checkout.
+**Haunted Store** is a horror-themed fictional e-commerce store I developed as a personal project. The idea was to create a shop where visitors could explore the products and try out the shopping flow, from searching to a demo checkout. I worked on **building the interface with React and JavaScript**, organizing the application’s pages and components. I implemented search, product filtering and sorting, favorites, a shopping cart and navigation between pages with **React Router**.
 
-I used **React, JavaScript, Vite, React Router and CSS** to work on the interface and component structure. The project is available online, so you can explore its features.
+I also worked on **CSS styling and responsive layouts**, keeping the store’s visual identity across different screen sizes. This project gave me a chance to practice creating components and interaction logic, taking care of both how the interface looks and how it works.
+
+**Technologies:** React, JavaScript, Vite, React Router and CSS. The checkout is a demo and does not process real payments.
 
 [Explore Haunted Store ↗](https://haunted-store.vercel.app/)
 
@@ -75,13 +77,6 @@ I also contributed to **accessibility features**, including dark mode, high cont
 
 <br>
 
-<details>
-<summary><strong>Other projects from my studies</strong></summary>
-
-- **Fatal Lady Dashboard:** an academic project for exploring e-commerce information, with a database connection and interactive charts. Python, Streamlit, Plotly, SQLAlchemy and PostgreSQL.
-- **Turma do Bem:** an academic team project for donor and partner relationships, involving data organization and automation. It includes a chatbot integration with Grok and Telegram through Node-RED; Python, Java and Git/GitHub are also part of the project.
-
-</details>
 
 <br><br>
 
@@ -89,7 +84,7 @@ I also contributed to **accessibility features**, including dark mode, high cont
 
 <br>
 
-These technologies are part of my projects and studies. **Back-end development and data are equally important to me**; interfaces, automation and cloud round out that education.
+These technologies are part of my projects and studies. **Back-end development and data are equally important to me!** Interfaces, automation and cloud round out that education.
 
 <br>
 
@@ -103,7 +98,7 @@ These technologies are part of my projects and studies. **Back-end development a
 <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/plotly/plotly-original.svg" width="44" height="44" alt="Plotly" title="Plotly" /> &nbsp;
 </p>
 
-Python · FastAPI · SQL · PostgreSQL · SQLAlchemy · APIs REST · Streamlit · Plotly.
+Python · FastAPI · SQL · PostgreSQL · SQLAlchemy · REST APIs · Streamlit · Plotly.
 
 <br>
 
@@ -129,7 +124,7 @@ JavaScript · React · Vite · React Router · HTML · CSS · Jinja2 · Web Spee
 <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/azure/azure-original.svg" width="44" height="44" alt="Azure" title="Azure" /> &nbsp;
 </p>
 
-Git/GitHub in projects; Java as part of my academic education; Azure fundamentals and knowledge of AWS. Academic deployment with Azure, Nginx and HTTPS. Node-RED and a chatbot integration in an academic project.
+Git/GitHub in projects; Java as part of my academic education; Azure fundamentals and some knowledge of AWS. Academic deployment with Azure, Nginx and HTTPS. Node-RED and a chatbot integration in an academic project.
 
 <br>
 
@@ -140,14 +135,20 @@ Git/GitHub in projects; Java as part of my academic education; Azure fundamental
 
 <br>
 
-[![AZ-900 / Microsoft Certified Azure Fundamentals · SFPC / Scrum Foundation Professional Certification CertiProf](assets/macario/credenciais-en.png)](https://www.credly.com/users/gabrielly-macario.3c9e8352)
+![AZ-900 / Microsoft Certified Azure Fundamentals · SFPC / Scrum Foundation Professional Certification CertiProf](assets/macario/credenciais-en.png)
 
 <br>
 
 - **Microsoft Certified: Azure Fundamentals — AZ-900:** cloud computing, Azure services, security, governance and management fundamentals.
 - **Scrum Foundation Professional Certification — SFPC, CertiProf:** Scrum framework fundamentals, roles, events and artifacts.
 
-[View my credentials ↗](https://www.credly.com/users/gabrielly-macario.3c9e8352)
+<p align="center">
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/GabriellyMacarioxz/AE52759773F71D01?sharingId=879D02BC00E98C37"><img src="assets/macario/botao-az900.png" width="190" alt="AZ-900 — Microsoft Learn" /></a>
+  &nbsp;
+  <a href="assets/macario/scrum-foundation.jpg"><img src="assets/macario/botao-scrum.png" width="190" alt="Scrum Foundation — CertiProf" /></a>
+  &nbsp;
+  <a href="https://www.credly.com/users/gmacarioxz"><img src="assets/macario/botao-demais-en.png" width="190" alt="Other credentials — Credly" /></a>
+</p>
 
 <br><br>
 
@@ -193,4 +194,5 @@ These courses complement my technical education and university studies. They cov
 ![Thanks for stopping by! It was lovely having you here. See you around!](assets/macario/obrigada-en.gif)
 
 <sub>[About the images](CREDITOS.md)</sub>
+
 
