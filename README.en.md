@@ -1,107 +1,190 @@
-<p align="right"><a href="README.md">Português</a> · <strong>English</strong> · <a href="assets/macario/hero-en.png">No animation</a></p>
+<p align="right">
+  <a href="README.md"><img src="assets/macario/idioma-pt.png" width="118" alt="Português" /></a>
+  &nbsp;
+  <a href="README.en.md"><img src="assets/macario/idioma-en.png" width="118" alt="English" /></a>
+</p>
 
-![Gabrielly Macario — Back-end, data and applied AI](assets/macario/hero-en.gif)
+<br>
+
+![Look who stopped by! Gabrielly Macario — back-end, data and applied AI](assets/macario/hero-en.gif)
+
+<br>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gabriellymcr-ribeiro"><img src="assets/macario/link-linkedin.png" width="156" alt="LinkedIn" /></a>
   &nbsp;
   <a href="https://www.credly.com/users/gabrielly-macario.3c9e8352"><img src="assets/macario/link-credly.png" width="156" alt="Credly" /></a>
   &nbsp;
-  <a href="https://github.com/GMacarioxz?tab=repositories"><img src="assets/macario/link-repos.png" width="156" alt="My repositories" /></a>
+  <a href="https://github.com/GMacarioxz?tab=repositories"><img src="assets/macario/link-repos.png" width="156" alt="GitHub" /></a>
 </p>
+
+<br><br>
 
 ![A little about me](assets/macario/sobre-en.png)
 
-I’m studying **Systems Analysis and Development at FIAP**, with expected graduation in **July 2028**. My education also includes Systems Development at SENAI Francisco Matarazzo and Administration at ETEC Parque da Juventude.
+<br>
 
-My main interests are **back-end development and data**. My projects involve Python, APIs, front-end and back-end integration, and data visualization. I also study AI and automation and have taken part in an academic project involving a chatbot integration.
+<img align="left" src="assets/macario/computador.png" width="25%" alt="Pixel-art computer with flowers and a terminal" />
+
+My background brings together **Business Administration and Systems Development**. I studied Business Administration at ETEC Parque da Juventude and Systems Development at SENAI Francisco Matarazzo. I’m now studying **Systems Analysis and Development at FIAP**, with expected graduation in **July 2028**.
+
+<br clear="left">
+
+At SENAI, I took part in a team e-commerce project, working on **back-end development, front-end integration, checkout and user pages**. I also helped integrate the application with the database. This was one of the settings where I used **Python, FastAPI, PostgreSQL and SQLAlchemy**. I also participated in a dashboard project with **Streamlit and Plotly**.
+
+Some of my projects take a different direction: I built **Haunted Store**, a fictional shop with **React and JavaScript**, and I’m part of the team behind **Meu Tempo**, an accessibility and urban mobility prototype. These different experiences are part of my development education.
+
+My two main interests are **back-end development and data**. AI and automation are also part of my studies and academic projects, including a chatbot integration with **Node-RED**. This is where I share what I’ve built and what I’m learning — there’s still plenty to explore.
 
 **Intermediate English (B1).**
 
+<br><br>
+
 ![Featured projects](assets/macario/projetos-en.png)
 
-[![Haunted Store — React / JavaScript / Vite](assets/macario/haunted-en.png)](https://haunted-store.vercel.app/)
+<br>
 
-A fictional e-commerce store I developed as a **personal project**, with search, filters, sorting, favorites, a shopping cart and a demo checkout.
+[![Haunted Store — a personal React and JavaScript project](assets/macario/haunted-en.png)](https://haunted-store.vercel.app/)
 
-**Stack:** React · JavaScript · Vite · React Router · CSS.
+<br>
 
-[Open Haunted Store ↗](https://haunted-store.vercel.app/)
+**Haunted Store** is a fictional e-commerce store I developed as a personal project. It includes search, filters, sorting, favorites, a shopping cart and a demo checkout.
 
-![Fatal Lady — Python / FastAPI / PostgreSQL](assets/macario/fatal-en.png)
+I used **React, JavaScript, Vite, React Router and CSS** to work on the interface and component structure. The project is available online, so you can explore its features.
 
-A full-stack e-commerce project developed **as a team at SENAI**. I worked on **back-end development, front-end integration, checkout and user pages**, and **helped integrate the application with the database**.
+[Explore Haunted Store ↗](https://haunted-store.vercel.app/)
 
-The project includes authentication, a catalog, cart, checkout and administrative features, with an academic deployment using Azure, Nginx and HTTPS.
+<br><br>
 
-**Project stack:** Python · FastAPI · PostgreSQL · SQLAlchemy · Jinja2 · HTML · CSS · JavaScript.
+[![Meu Tempo — accessibility and urban mobility, a FIAP team project](assets/macario/meu-tempo-en.png)](https://github.com/TDB-challenge/meu-tempo)
 
-<sub>The repository is private, and I don’t have a public link to share.</sub>
+<br>
+
+**Meu Tempo** is an academic team project for **FIAP’s Global Solution**, focused on helping people with disabilities, older adults and people with reduced mobility move around the city more independently.
+
+I’m part of the project team. The web deliverable is a **front-end prototype built with HTML, CSS and JavaScript**, with demo flows for assisted crossings, requesting support at train stations and reporting urban barriers, as well as administrative dashboards and accessibility and text-to-speech features.
+
+These are simulated flows: data is stored in **localStorage and sessionStorage**, and speech features use the **Web Speech API**. This version runs in the browser, without an external back-end or database.
+
+[Visit the Meu Tempo repository ↗](https://github.com/TDB-challenge/meu-tempo)
+
+<br>
 
 <details>
-<summary><strong>Other projects</strong> — Fatal Lady Dashboard, Meu Tempo and Turma do Bem</summary>
+<summary><strong>Other projects from my studies</strong></summary>
 
-- **Fatal Lady Dashboard:** an academic dashboard for exploring e-commerce data, with a database connection and interactive charts. Python, Streamlit, Plotly, SQLAlchemy and PostgreSQL.
-- **Meu Tempo:** an academic team prototype at FIAP about accessibility and urban mobility, with interfaces, speech features and browser-based demo flows. HTML, CSS, JavaScript and Web Speech API.
-- **Turma do Bem:** an academic team project for donor and partner relationships, with data organization and automation. It includes a chatbot integration with Grok and Telegram through Node-RED. Python, Java and Git/GitHub are also part of the project.
+- **Fatal Lady Dashboard:** an academic project for exploring e-commerce information, with a database connection and interactive charts. Python, Streamlit, Plotly, SQLAlchemy and PostgreSQL.
+- **Turma do Bem:** an academic team project for donor and partner relationships, involving data organization and automation. It includes a chatbot integration with Grok and Telegram through Node-RED; Python, Java and Git/GitHub are also part of the project.
 
 </details>
 
+<br><br>
+
 ![Technologies](assets/macario/stack-en.png)
+
+<br>
+
+These technologies are part of my projects and studies. **Back-end development and data are equally important to me**; interfaces, automation and cloud round out that education.
+
+<br>
 
 **Back-end and data · projects**
 
 <p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg" width="44" height="44" alt="Python" title="Python" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/fastapi/fastapi-original.svg" width="44" height="44" alt="FastAPI" title="FastAPI" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/postgresql/postgresql-original.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/streamlit/streamlit-original.svg" width="44" height="44" alt="Streamlit" title="Streamlit" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/plotly/plotly-original.svg" width="44" height="44" alt="Plotly" title="Plotly" /> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg" width="44" height="44" alt="Python" title="Python" /> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/fastapi/fastapi-original.svg" width="44" height="44" alt="FastAPI" title="FastAPI" /> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/postgresql/postgresql-original.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL" /> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/streamlit/streamlit-original.svg" width="44" height="44" alt="Streamlit" title="Streamlit" /> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/plotly/plotly-original.svg" width="44" height="44" alt="Plotly" title="Plotly" /> &nbsp;
 </p>
-Python · FastAPI · SQL · PostgreSQL · SQLAlchemy · REST APIs · Streamlit · Plotly.
+
+Python · FastAPI · SQL · PostgreSQL · SQLAlchemy · APIs REST · Streamlit · Plotly.
+
+<br>
 
 **Interfaces · projects**
 
 <p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript" title="JavaScript" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg" width="44" height="44" alt="React" title="React" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/vitejs/vitejs-original.svg" width="44" height="44" alt="Vite" title="Vite" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/html5/html5-original.svg" width="44" height="44" alt="HTML" title="HTML" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/css3/css3-original.svg" width="44" height="44" alt="CSS" title="CSS" /> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript" title="JavaScript" /> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg" width="44" height="44" alt="React" title="React" /> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/vitejs/vitejs-original.svg" width="44" height="44" alt="Vite" title="Vite" /> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/html5/html5-original.svg" width="44" height="44" alt="HTML" title="HTML" /> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/css3/css3-original.svg" width="44" height="44" alt="CSS" title="CSS" /> &nbsp;
 </p>
-JavaScript · React · Vite · React Router · HTML · CSS · Jinja2.
+
+JavaScript · React · Vite · React Router · HTML · CSS · Jinja2 · Web Speech API.
+
+<br>
 
 **Tools, education and cloud**
 
 <p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/git/git-original.svg" width="44" height="44" alt="Git" title="Git" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/java/java-original.svg" width="44" height="44" alt="Java" title="Java" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/azure/azure-original.svg" width="44" height="44" alt="Azure" title="Azure" /> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/git/git-original.svg" width="44" height="44" alt="Git" title="Git" /> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/java/java-original.svg" width="44" height="44" alt="Java" title="Java" /> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/azure/azure-original.svg" width="44" height="44" alt="Azure" title="Azure" /> &nbsp;
 </p>
-Git/GitHub in projects; Java as part of my academic education; Azure fundamentals and knowledge of AWS. Academic deployment with Azure, Nginx and HTTPS. Node-RED and a chatbot integration in an academic project; Power BI and AI fundamentals through courses.
 
-![My little workspace](assets/macario/workspace-en.gif)
+Git/GitHub in projects; Java as part of my academic education; Azure fundamentals and knowledge of AWS. Academic deployment with Azure, Nginx and HTTPS. Node-RED and a chatbot integration in an academic project.
+
+<br>
+
+
+<br><br>
 
 ![Certifications](assets/macario/certificados-en.png)
 
-[![Microsoft Certified Azure Fundamentals AZ-900 / Scrum Foundation Professional Certification SFPC CertiProf](assets/macario/credenciais-en.png)](https://www.credly.com/users/gabrielly-macario.3c9e8352)
+<br>
+
+[![AZ-900 / Microsoft Certified Azure Fundamentals · SFPC / Scrum Foundation Professional Certification CertiProf](assets/macario/credenciais-en.png)](https://www.credly.com/users/gabrielly-macario.3c9e8352)
+
+<br>
 
 - **Microsoft Certified: Azure Fundamentals — AZ-900:** cloud computing, Azure services, security, governance and management fundamentals.
-- **Scrum Foundation Professional Certification — SFPC, CertiProf:** Scrum fundamentals, roles, events and artifacts.
+- **Scrum Foundation Professional Certification — SFPC, CertiProf:** Scrum framework fundamentals, roles, events and artifacts.
 
-[View my credentials on Credly ↗](https://www.credly.com/users/gabrielly-macario.3c9e8352)
+[View my credentials ↗](https://www.credly.com/users/gabrielly-macario.3c9e8352)
 
-<details>
-<summary>Courses</summary>
+<br><br>
 
-At SENAI, I took Cloud Services Deployment — Microsoft AZ-900, AI Fundamentals — Microsoft AI-900, Google Cloud Foundations, Generative AI Fundamentals — Google Cloud, Python for Data Science, Python for Cybersecurity and Microsoft Power BI courses.
+![Courses and learning](assets/macario/cursos-en.png)
 
-The AZ-900 course and the official certification are separate achievements. AI-900 and Google Cloud are listed as courses.
+<br>
 
-</details>
+<img align="left" src="assets/macario/livros.png" width="25%" alt="Pixel-art books and a flower" />
+
+These courses complement my technical education and university studies. They cover **programming, data, cloud and artificial intelligence**, from cloud and AI fundamentals to Python and data visualization tools. These are the subjects I’ve studied along the way.
+
+<br clear="left">
+
+- **Cloud Services Deployment — Microsoft AZ-900 · SENAI**  
+  Cloud computing and Azure services fundamentals, including security, governance and management concepts. I completed the course and also earned the official **Azure Fundamentals** certification shown above.
+
+- **AI Fundamentals — Microsoft AI-900 · SENAI**  
+  Artificial intelligence and machine learning concepts, along with AI applications. This provides a foundation for understanding the tools I use and continuing my studies in AI.
+
+- **Google Cloud Foundations · SENAI**  
+  An introduction to cloud computing and Google Cloud fundamentals. It complements my cloud studies and is listed here as a course.
+
+- **Generative AI Fundamentals — Google Cloud · SENAI**  
+  An introduction to generative AI concepts and potential applications. This is fundamentals training, separate from the chatbot integrations used in an academic project.
+
+- **Python Programming for Data Science · SENAI**  
+  Python for working with data, analysis and visualization. I also have knowledge of Pandas and Matplotlib; in projects, I use Streamlit and Plotly to present information through dashboards.
+
+- **Python Programming for Cybersecurity · SENAI**  
+  Python in the context of information security, as part of my additional programming education.
+
+- **Microsoft Power BI · SENAI**  
+  Training in data visualization and dashboard creation with Power BI. This complements the dashboards I build with Python; they are different tools and experiences.
+
+<br>
+
+<sub>AI-900 and Google Cloud are listed as courses. My certifications are AZ-900 and Scrum Foundation (SFPC).</sub>
+
+<br><br>
 
 ---
 
-Thanks for stopping by ♡
+Thanks for stopping by!
 
 <sub>[About the images](CREDITOS.md)</sub>
