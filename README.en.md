@@ -4,11 +4,7 @@
   <a href="README.en.md"><img src="assets/macario/idioma-en.png" width="118" alt="English" /></a>
 </p>
 
-<br>
-
 ![Look who stopped by! Gabrielly Macario — back-end, data and applied AI](assets/macario/hero-en.gif)
-
-<br>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gabriellymcr-ribeiro"><img src="assets/macario/link-linkedin.png" width="156" alt="LinkedIn" /></a>
@@ -18,11 +14,18 @@
   <a href="https://github.com/GMacarioxz?tab=repositories"><img src="assets/macario/link-repos.png" width="156" alt="GitHub" /></a>
 </p>
 
+<div align="justify">
+
+
 <br><br>
 
 ![A little about me](assets/macario/sobre-en.png)
 
 <br>
+
+<h3 align="justify">Hi, I’m Gabrielly! I’m 19 years old and I enjoy technology.</h3>
+
+I enjoy learning by putting ideas into practice. I’m mainly interested in back-end development and data, and I also study AI and automation. Here you’ll find some of the projects from that journey.
 
 <img align="left" src="assets/macario/computador.png" width="25%" alt="Pixel-art computer with flowers and a terminal" />
 
@@ -181,10 +184,10 @@ These courses complement my technical education and university studies. They cov
 
 <sub>AI-900 and Google Cloud are listed as courses. My certifications are AZ-900 and Scrum Foundation (SFPC).</sub>
 
-<br><br>
+</div>
 
----
+<br>
 
-Thanks for stopping by!
+![Thanks for stopping by! It was lovely having you here. See you around!](assets/macario/obrigada-en.gif)
 
 <sub>[About the images](CREDITOS.md)</sub>
