@@ -162,6 +162,11 @@ These courses complement my technical education and university studies. They cov
 
 <br clear="left">
 
+![My seven SENAI courses](assets/macario/cursos-lista-en.png)
+
+<details>
+<summary>Read course descriptions</summary>
+
 - **Cloud Services Deployment — Microsoft AZ-900 · SENAI**  
   Cloud computing and Azure services fundamentals, including security, governance and management concepts. I completed the course and also earned the official **Azure Fundamentals** certification shown above.
 
@@ -182,6 +187,9 @@ These courses complement my technical education and university studies. They cov
 
 - **Microsoft Power BI · SENAI**  
   Training in data visualization and dashboard creation with Power BI. This complements the dashboards I build with Python; they are different tools and experiences.
+
+
+</details>
 
 <br>
 

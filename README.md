@@ -156,6 +156,11 @@ Meus cursos complementam o que estudo na formação técnica e na faculdade. Ele
 
 <br clear="left">
 
+![Meus sete cursos no SENAI](assets/macario/cursos-lista-pt.png)
+
+<details>
+<summary>Ler descrições dos cursos</summary>
+
 - **Implantação de Serviços em Nuvem — Microsoft AZ-900 · SENAI**  
   Fundamentos de computação em nuvem e serviços Azure, com conceitos de segurança, governança e gerenciamento. Fiz o curso e também obtive a certificação oficial **Azure Fundamentals**, apresentada acima.
 
@@ -177,7 +182,12 @@ Meus cursos complementam o que estudo na formação técnica e na faculdade. Ele
 - **Microsoft Power BI · SENAI**  
   Formação em visualização de dados e criação de dashboards no Power BI. Esse curso complementa os projetos de dashboard que desenvolvo com Python; são ferramentas e experiências diferentes.
 
+
+</details>
+
 <br>
+
+<sub>AI-900 e Google Cloud estão apresentados como cursos. Minhas certificações são AZ-900 e Scrum Foundation (SFPC).</sub>
 
 </div>
 
