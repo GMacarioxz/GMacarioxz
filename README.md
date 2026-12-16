@@ -23,7 +23,7 @@
 
 <br>
 
-<h3 align="justify">Oie, sou a Gabrielly, mas pode me chamar de Gaby! Tenho 19 anos e gosto de transformar aquele “será que dá pra fazer?” em projeto.</h3>
+<h3 align="justify">Oie, sou a Gabrielly, mas pode me chamar de Gaby! Tenho 19 anos e adoooro o mundo da tecnologia. ❤️</h3>
 
 Gosto de aprender colocando as ideias em prática. Meu interesse está principalmente em back-end e dados, mas também estudo IA e automação. Aqui você encontra um pouco dos projetos que fazem parte desse caminho e alguns que ainda estou construindo! KK. Tudo no seu tempo!
 
