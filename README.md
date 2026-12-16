@@ -62,9 +62,7 @@ Usei **React, JavaScript, Vite, React Router e CSS** para trabalhar a organizaç
 
 **Meu Tempo** é um projeto que desenvolvi em equipe na **Global Solution da FIAP**, pensando na autonomia de pessoas com deficiência, pessoas idosas e pessoas com mobilidade reduzida nos deslocamentos pela cidade.
 
-Nesse projeto, trabalhei nas **interfaces do aplicativo e da área administrativa**, incluindo telas de cadastro e login, validação de formulários e painéis de atendimento. Também contribuí para conectar as solicitações feitas pelo cidadão ao acompanhamento nos painéis, nos fluxos demonstrativos de travessia, apoio em estações e zeladoria urbana.
-
-Outra parte da minha participação foi nos **recursos de acessibilidade**: ajustes de tema escuro, alto contraste, tamanho dos textos, preferências salvas e orientações por voz. Também fiz ajustes de responsividade para melhorar o uso em telas menores. Foi um projeto em que trabalhei tanto no visual quanto na lógica das interações com **JavaScript**.
+Nesse projeto, trabalhei nas **interfaces do aplicativo e da área administrativa**, incluindo telas de cadastro e login, validação de formulários e painéis de atendimento. Também contribuí para conectar as solicitações feitas pelo cidadão ao acompanhamento nos painéis, nos fluxos demonstrativos de travessia, apoio em estações e zeladoria urbana. Outra parte da minha participação foi nos **recursos de acessibilidade**: ajustes de tema escuro, alto contraste, tamanho dos textos, preferências salvas e orientações por voz. Também fiz ajustes de responsividade para melhorar o uso em telas menores. Foi um projeto em que trabalhei tanto no visual quanto na lógica das interações com **JavaScript**.
 
 **Tecnologias:** HTML, CSS, JavaScript e Web Speech API, com **localStorage e sessionStorage** para guardar os dados da demonstração no navegador. Essa entrega é um protótipo front-end, com fluxos simulados e sem back-end ou banco de dados externo.
 
@@ -75,7 +73,12 @@ Outra parte da minha participação foi nos **recursos de acessibilidade**: ajus
 <details>
 <summary><strong>Outros projetos da minha formação</strong></summary>
 
-- **Turma do Bem:** projeto acadêmico em equipe para relacionamento com doadores e parceiros, envolvendo organização de dados e automações. Inclui integração de chatbot com Grok e Telegram via Node-RED; Python, Java e Git/GitHub também fazem parte do projeto.
+**Turma do Bem** é um projeto acadêmico que desenvolvi em equipe para apoiar o relacionamento com doadores e parceiros, reunindo organização de informações e automação de processos.
+
+Nesse projeto, trabalhei no **desenvolvimento em Java e na modelagem do banco de dados relacional com Oracle SQL Developer Data Modeler**. Minha participação envolveu organizar as entidades, os atributos e os relacionamentos para representar as informações utilizadas pela aplicação. Também contribuí com a lógica em Java, relacionando as necessidades do projeto à estrutura dos dados.
+
+**Tecnologias da minha participação:** Java e Oracle SQL Developer Data Modeler, com foco em banco de dados relacional. O projeto também reúne automações e integração de chatbot com Grok e Telegram via Node-RED.
+
 
 </details>
 
@@ -85,7 +88,7 @@ Outra parte da minha participação foi nos **recursos de acessibilidade**: ajus
 
 <br>
 
-As stacks abaixo aparecem nos meus projetos e estudos. **Back-end e dados têm o mesmo espaço nos meus interesses**; interfaces, automação e cloud completam essa formação.
+As stacks abaixo aparecem nos meus projetos e estudos. **Back-end e dados têm o mesmo espaço nos meus interesses!**; interfaces, automação e cloud completam essa formação.
 
 <br>
 
