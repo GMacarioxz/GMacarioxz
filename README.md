@@ -49,8 +49,10 @@ Meus dois focos principais são **back-end e dados**. IA e automação também e
 
 <br>
 
-**Haunted Store** é um e-commerce fictício que desenvolvi como projeto pessoal. A loja reúne pesquisa, filtros, ordenação, favoritos, carrinho e um checkout demonstrativo.
-Usei **React, JavaScript, Vite, React Router e CSS** para trabalhar a organização da interface e dos componentes. O projeto está disponível para navegar e conhecer as funcionalidades.
+**Haunted Store** é um e-commerce fictício que desenvolvi como projeto pessoal, com uma temática de terror. A ideia foi criar uma loja em que fosse possível explorar os produtos e experimentar o fluxo de compra, da pesquisa ao checkout demonstrativo. Nesse projeto, trabalhei no **desenvolvimento da interface com React e JavaScript**, organizando as páginas e os componentes da aplicação. Implementei recursos de pesquisa, filtros e ordenação de produtos, além de favoritos, carrinho e navegação entre as páginas com **React Router**.
+Também trabalhei na **estilização com CSS e na responsividade**, mantendo a identidade visual da loja em diferentes tamanhos de tela. Foi um projeto em que pude praticar a criação de componentes e a lógica das interações, cuidando tanto da aparência quanto do funcionamento da interface.
+
+**Tecnologias:** React, JavaScript, Vite, React Router e CSS. O checkout é demonstrativo, sem processamento de pagamentos reais.
 
 [Conhecer a Haunted Store ↗](https://haunted-store.vercel.app/)
 
