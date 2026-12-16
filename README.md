@@ -179,8 +179,6 @@ Meus cursos complementam o que estudo na formação técnica e na faculdade. Ele
 
 <br>
 
-<sub>AI-900 e Google Cloud estão apresentados como cursos. Minhas certificações são AZ-900 e Scrum Foundation (SFPC).</sub>
-
 </div>
 
 <br>
