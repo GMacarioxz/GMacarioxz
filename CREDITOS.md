@@ -1,7 +1,5 @@
-# Sobre o visual
+# Sobre as imagens
 
-Escolhi rosa claro e verde-sálvia para o meu perfil. A coelhinha de fones, as flores e os detalhes em pixel art acompanham a assinatura cursiva.
+A coelhinha, as flores, os títulos e as outras ilustrações foram feitos para o meu perfil. Os GIFs também têm versões estáticas em PNG na pasta `assets/macario`.
 
-As ilustrações foram criadas para este perfil. Os arquivos ficam em `assets/macario`, com animações em GIF e versões estáticas em PNG.
-
-A assinatura usa Segoe Script; os demais textos das artes usam Arial. As imagens e mascotes dos perfis de referência não foram reutilizados.
+As artes usam Segoe Script e Arial. Os ícones das tecnologias são do [Devicon](https://github.com/devicons/devicon), sob [licença MIT](https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/LICENSE). Os nomes e logotipos das tecnologias pertencem aos seus respectivos titulares.
