@@ -152,7 +152,7 @@ Git/GitHub in projects; Java as part of my academic education; Azure fundamental
 
 <br><br>
 
-![Courses and learning](assets/macario/cursos-en.png)
+![Main courses and learning](assets/macario/cursos-en.png)
 
 <br>
 
@@ -164,32 +164,7 @@ These courses complement my technical education and university studies. They cov
 
 ![My seven SENAI courses](assets/macario/cursos-lista-en.png)
 
-<details>
-<summary>Read course descriptions</summary>
 
-- **Cloud Services Deployment — Microsoft AZ-900 · SENAI**  
-  Cloud computing and Azure services fundamentals, including security, governance and management concepts. I completed the course and also earned the official **Azure Fundamentals** certification shown above.
-
-- **AI Fundamentals — Microsoft AI-900 · SENAI**  
-  Artificial intelligence and machine learning concepts, along with AI applications. This provides a foundation for understanding the tools I use and continuing my studies in AI.
-
-- **Google Cloud Foundations · SENAI**  
-  An introduction to cloud computing and Google Cloud fundamentals. It complements my cloud studies and is listed here as a course.
-
-- **Generative AI Fundamentals — Google Cloud · SENAI**  
-  An introduction to generative AI concepts and potential applications. This is fundamentals training, separate from the chatbot integrations used in an academic project.
-
-- **Python Programming for Data Science · SENAI**  
-  Python for working with data, analysis and visualization. I also have knowledge of Pandas and Matplotlib; in projects, I use Streamlit and Plotly to present information through dashboards.
-
-- **Python Programming for Cybersecurity · SENAI**  
-  Python in the context of information security, as part of my additional programming education.
-
-- **Microsoft Power BI · SENAI**  
-  Training in data visualization and dashboard creation with Power BI. This complements the dashboards I build with Python; they are different tools and experiences.
-
-
-</details>
 
 <br>
 
