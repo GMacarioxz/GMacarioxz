@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/gabriellymcr-ribeiro"><img src="assets/macario/link-linkedin.png" width="156" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="https://www.credly.com/users/gabrielly-macario.3c9e8352"><img src="assets/macario/link-credly.png" width="156" alt="Credly" /></a>
+  <a href="https://www.credly.com/users/gmacarioxz"><img src="assets/macario/link-credly.png" width="156" alt="Credly" /></a>
   &nbsp;
   <a href="https://github.com/GMacarioxz?tab=repositories"><img src="assets/macario/link-repos.png" width="156" alt="GitHub" /></a>
 </p>
